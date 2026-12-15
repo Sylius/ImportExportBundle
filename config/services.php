@@ -57,8 +57,7 @@ return static function (ContainerConfigurator $container) {
         ->args([
             service('sylius_import_export.repository.process_export'),
             service('sylius_import_export.export.event_bus'),
-        ])
-        ->tag('messenger.middleware');
+        ]);
 
     $services->set('sylius_import_export.messenger.command_handler.create_import_process', CreateImportProcessHandler::class)
         ->args([
